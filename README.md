@@ -1,13 +1,13 @@
 # 🏁 Race Schedule – downloads
 
-Shows when the next online races start for every series in **Le Mans Ultimate** (Race Control daily races) and **RaceRoom Ranked**, with live countdowns in your own time zone.
+Shows when the next online races start for every **RaceRoom Ranked** series, with live countdowns in your own time zone. For **Le Mans Ultimate** it links to the official Race Control schedule, because their new website doesn't share race times with other apps.
 
 - One card per series: track, race length, cars, and the next start times
-- Filter by level (Beginner / Intermediate / Advanced) or race type (Daily sprint / Daily feature / Weekly)
-- RaceRoom: see how many drivers have signed up for each race, filter by region, and see which track the series moves to next
+- Filter by race type (Daily sprint / Daily feature / Weekly) or region
+- See how many drivers have signed up for each race, and which track the series moves to next
 - Updates itself every 5 minutes
 
-> **Unofficial fan tool.** It isn't made by or affiliated with Motorsport Games, Studio 397, Race Control or RaceRoom/KW Studios. It reads their public schedule pages and, for RaceRoom, the data the game client uses. If either site changes, the affected tab may stop working until a new version is released.
+> **Unofficial fan tool.** It isn't made by or affiliated with Motorsport Games, Studio 397, Race Control or RaceRoom/KW Studios. It reads the data the RaceRoom game client uses. If RaceRoom changes its site, the schedule may stop working until a new version is released.
 
 This repository only hosts the downloads. You don't need a GitHub account.
 
@@ -69,7 +69,7 @@ sudo systemctl daemon-reload
 sudo systemctl enable --now race-schedule
 ```
 
-The site is then at `http://<server-address>:4567`. In `--server` mode it listens on all network interfaces and never opens a browser. It fetches each schedule at most once every 3 minutes, however many people are viewing.
+The site is then at `http://<server-address>:4567`. In `--server` mode it listens on all network interfaces and never opens a browser. It fetches the schedule at most once every 3 minutes, however many people are viewing.
 
 | Flag | Environment variable | Default |
 |---|---|---|
